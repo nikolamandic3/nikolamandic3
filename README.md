@@ -1,5 +1,4 @@
-[<img src="https://img.shields.io/badge/-GitHub-black?style=for-the-badge&logo=github" />](https://github.com/nikolamandic3)
-[<img src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge" />](https://www.linkedin.com/in/YOUR-LINKEDIN/)
+[<img src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge" />](https://www.linkedin.com/in/nikola-mandi%C4%87-18979540b/)
 [<img src="https://img.shields.io/badge/-Email-red?style=for-the-badge" />](mailto:mandicnikola32@gmail.com)
 
 

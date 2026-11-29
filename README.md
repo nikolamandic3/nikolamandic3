@@ -18,5 +18,5 @@ Hi, I'm Nikola. I'm learning Python by building small projects, one at a time. I
 </p>
 
 <p align="center">
-  <i>Replace this caption with a short line about your hero image.</i>
+  <i>Original thread art after "The school of Athens" by Raphael. Made by Opus 5.5</i>
 </p>

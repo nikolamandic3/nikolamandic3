@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>
-For four years I have taken part in competitions in automation, and this year for the first time in biology. My goal is to combine automation, biology and AI in my projects. Considering the data in AlphaFold, the progress of AI and the application of automation, I belive it is possible to create new ways of treating known diseases in the least invasive way, which results in shorter and faster recovery for patient. This is my long-term goal. I row and I enjoy reading books on neuroscience, philosophy and communication.
+For four years I have taken part in competitions in automation, and this year for the first time in biology. My goal is to combine automation, biology and AI in my projects. Considering the data in AlphaFold, the progress of AI such as CellGemma and the application of automation, I belive it is possible to create new ways of treating known diseases in the least invasive way, which results in shorter and faster recovery for patient. This is my long-term goal. I row and I enjoy reading books on neuroscience, philosophy and communication.
 </b>
 </p>
 
